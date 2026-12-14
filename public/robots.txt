@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /herroadmin
+Disallow: /dashboard
+Disallow: /profile
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+
+Sitemap: https://herro.co.id/sitemap.xml
